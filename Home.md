@@ -1,6 +1,7 @@
 # Welcome to the cutillib wiki!
 
-## There are 4 components to this project.
+## Components
+There are 4 components to this project.
 ### colortable
 
 The h file for this part is colortable.h.
